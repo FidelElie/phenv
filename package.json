@@ -18,7 +18,8 @@
     "format": "oxfmt",
     "format:check": "oxfmt --check",
     "knip": "knip",
-    "prepare": "lefthook install"
+    "prepare": "lefthook install",
+    "node": "tsx"
   },
   "devDependencies": {
     "knip": "^6.56.2",
@@ -27,6 +28,7 @@
     "oxlint": "^1.98.0",
     "publint": "^0.3.25",
     "tsdown": "^0.23.10",
+    "tsx": "^4.23.16",
     "turbo": "^2.11.16",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
