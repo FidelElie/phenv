@@ -1,0 +1,53 @@
+{
+  "name": "phenv",
+  "version": "0.1.0",
+  "description": "A fast CLI tool for helping manage multiple env files",
+  "keywords": [
+    "cli",
+    "command-line-application",
+    "env",
+    "environment-variables",
+    "profiles",
+    "terminal",
+    "toml",
+    "typescript"
+  ],
+  "bugs": {
+    "url": "git+https://github.com/FidelElie/phenv/issues"
+  },
+  "license": "MIT",
+  "author": "Fidel Elie <fidel.elie@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FidelElie/phenv.git",
+    "directory": "cli"
+  },
+  "bin": {
+    "phenv": "./dist/index.mjs"
+  },
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "lint": "oxlint",
+    "typecheck": "tsc --noEmit",
+    "build": "tsdown",
+    "prepublishOnly": "pnpm build"
+  },
+  "dependencies": {
+    "@clack/prompts": "^1.9.0",
+    "citty": "^0.2.2",
+    "picocolors": "^1.1.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "@phenv/workspace",
+  "private": true,
+  "bugs": {
+    "url": "git+https://github.com/FidelElie/phenv/issues"
+  },
+  "author": "Fidel Elie",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FidelElie/phenv.git"
+  },
+  "scripts": {
+    "@cli": "pnpm --filter phenv",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "lint:fix": "turbo run lint -- --fix",
+    "typecheck": "turbo run typecheck",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
+    "knip": "knip",
+    "prepare": "lefthook install"
+  },
+  "devDependencies": {
+    "knip": "^6.56.2",
+    "lefthook": "^2.3.3",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "publint": "^0.3.25",
+    "tsdown": "^0.23.10",
+    "turbo": "^2.11.16",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^12.29.0"
+    }
+  }
+}

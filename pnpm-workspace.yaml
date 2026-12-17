@@ -1,0 +1,7 @@
+packages:
+  - cli
+allowBuilds:
+  lefthook: true
+permissions:
+  tsdown:
+    skills: true

@@ -1,0 +1,7 @@
+pre-commit:
+  commands:
+    format:
+      glob: "*.{js,jsx,ts,tsx,json,jsonc,md,mdx,yaml,yml,css,scss,html}"
+      exclude: "apps/desktop/routes.ts"
+      run: pnpm oxfmt {staged_files}
+      stage_fixed: true
